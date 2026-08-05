@@ -18,3 +18,4 @@ Welcome to the OmniTerm wiki!
 * Support better for coding agent.
 * Save last working session after close the app.
 * Add feature `Desktop`, allow group terminal windows into some group and user can switch btw groups to display the terminals they want to show in the viewport.
+* Using Markdown Explorer implementation for rendering `.md` files.
