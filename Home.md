@@ -3,7 +3,6 @@ Welcome to the OmniTerm wiki!
 ### In-comming features
 
 * Resize any terminal window.
-* Import workspace(s) by `.workspace` (VS Code/ VS Codium workspace config file) or `JSON` (same format with `.workspace`) files.
 * Support import/ backup all settings.
 * Fix zoom in/out windows issue.
 * Support Ubuntu & macOS.
